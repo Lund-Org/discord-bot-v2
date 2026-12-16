@@ -53,5 +53,6 @@
       }
     }
   },
-  "defaultProject": "lundprod"
+  "defaultProject": "lundprod",
+  "useDaemonProcess": false
 }
