@@ -124,9 +124,19 @@ export const BacklogView = ({ username, discordId }: BacklogViewProps) => {
             },
           },
         }}
+        tabListProps={{
+          maxW: '100%',
+          overflowX: 'auto',
+          overflowY: 'clip',
+          sx: {
+            '.chakra-tabs__tab': {
+              whiteSpace: 'nowrap',
+            },
+          },
+        }}
       >
         <TabPanels>
-          <TabPanel>
+          <TabPanel px={0}>
             <GameTable
               status="BACKLOG"
               page={currentStatus === TABS.BACKLOG ? page : 1}
@@ -134,7 +144,7 @@ export const BacklogView = ({ username, discordId }: BacklogViewProps) => {
               dateField={'createdAt'}
             />
           </TabPanel>
-          <TabPanel>
+          <TabPanel px={0}>
             <GameTable
               status="CURRENTLY"
               page={currentStatus === TABS.IN_PROGRESS ? page : 1}
@@ -142,7 +152,7 @@ export const BacklogView = ({ username, discordId }: BacklogViewProps) => {
               dateField={'startedAt'}
             />
           </TabPanel>
-          <TabPanel>
+          <TabPanel px={0}>
             <GameTable
               status="FINISHED"
               page={currentStatus === TABS.FINISHED ? page : 1}
@@ -151,7 +161,7 @@ export const BacklogView = ({ username, discordId }: BacklogViewProps) => {
               onReview={(x) => setReviewedItem(x)}
             />
           </TabPanel>
-          <TabPanel>
+          <TabPanel px={0}>
             <GameTable
               status="ABANDONED"
               page={currentStatus === TABS.ABANDONED ? page : 1}
@@ -160,7 +170,7 @@ export const BacklogView = ({ username, discordId }: BacklogViewProps) => {
               onReview={(x) => setReviewedItem(x)}
             />
           </TabPanel>
-          <TabPanel>
+          <TabPanel px={0}>
             <GameTable
               status="WISHLIST"
               page={currentStatus === TABS.WISHLIST ? page : 1}

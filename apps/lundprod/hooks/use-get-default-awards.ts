@@ -24,7 +24,6 @@ export const useGetDefaultAwards = () => {
       t('awards.defaultCategories.bestStrategy'),
       t('awards.defaultCategories.bestSports'),
       t('awards.defaultCategories.bestMultiplayer'),
-      t('awards.defaultCategories.mostAnticipated'),
     ],
     [t],
   );

@@ -183,6 +183,7 @@ export function BacklogWrapper() {
           tabListProps={{
             maxW: '100%',
             overflowX: 'auto',
+            overflowY: 'clip',
             sx: {
               '.chakra-tabs__tab': {
                 whiteSpace: 'nowrap',

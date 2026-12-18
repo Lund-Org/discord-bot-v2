@@ -20,7 +20,7 @@
     "canvasHint": "(Pour partager les images : Clic droit > Enregistrer l'image)",
     "copyright": "Awards générée sur Lundprod.com",
     "defaultCategories": {
-      "accessibility": "Innovation en accessibility",
+      "accessibility": "Innovation en accessibilité",
       "bestAction": "Meilleur jeu d'action",
       "bestAdventure": "Meilleur jeu d'action / aventure",
       "bestAudio": "Meilleur design audio",
@@ -38,8 +38,7 @@
       "bestSports": "Meilleur jeu de sport / course",
       "bestStrategy": "Meilleur jeu de simulation / stratégie",
       "goty": "GOTY",
-      "impact": "Jeu avec un fort impact",
-      "mostAnticipated": "Jeu le plus attendu"
+      "impact": "Jeu avec un fort impact"
     },
     "disclaimer": "Beaucoup de gens critiquent les game awards, à juste titre, donc j'ai voulu proposer cet outil pour que chacun puisse faire sa propre liste.\nParce que le GOTY le plus important, c'est le votre.\nModifie les catégories, ajoute des jeux, tu peux cliquer sur un jeu pour le marquer comme gagnant de la catégorie.\nTu peux cliquer sur le bouton exporter en bas de la page pour avoir une image de tes awards !",
     "editAward": {
